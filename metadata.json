@@ -1,0 +1,6 @@
+{
+  "name": "Hassan's AI Legal Research Desk — Pakistan",
+  "description": "Criminal litigation legal research, statutory and precedent verification, case analysis, bail strategy, drafting, and courtroom preparation desk for practising advocates in Punjab, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
